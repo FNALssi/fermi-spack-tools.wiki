@@ -3,6 +3,9 @@
 
 However, for building software that is going to run in a Grid environment, encourage use of binary package distribution, and to assist our users who are migrating from UPS packaging, we have several [recommendations](recommendations) and [tools](tools), included in this repository.
 
+We have a more complete Spack Tutorial, done initially for Mu2e [Spack Tutorial.pdf](https://github.com/FNALssi/fermi-spack-tools/files/12662821/Spack.Tutorial.pdf)
+
+
 Getting Started
 
 The current recommendation is to use our bootstrap script to install spack, for one of our releases:
@@ -14,6 +17,7 @@ The current recommendation is to use our bootstrap script to install spack, for 
     * [v2_17_01_hotfix](https://github.com/FNALssi/spack-infrastructure/raw/v2_17_01_hotfixes/bin/bootstrap)
 * run "bootstrap.sh" 
 * Get a cup of coffee or your favorite beverage
+
 * source setup-env.sh 
 
 Sample session:
