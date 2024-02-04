@@ -59,3 +59,5 @@ git clone https://github.com/FNALssi/fermi-spack-tools
 /scratch/workspace/SE-668/label1/gcc-11.4.1/bundle/mu@3.14.03-gcc@13.1.0-cxx20-prof-gcc@11.4.1.yaml \
 /scratch/workspace/SE-668/label1/gcc-11.4.1/bundle/muse-ext@p052-gcc@13.1.0-cxx20-prof-gcc@11.4.1.yaml
 ```
+
+### Run the Jenkins job the build-spack-env.sh script [here](https://buildmaster.fnal.gov/buildmaster/job/build-spack-env/) with the appropiate parameters. Note: the command lines above are generated from the parameters of the Jenkins job.
