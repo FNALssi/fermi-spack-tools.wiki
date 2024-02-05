@@ -48,11 +48,11 @@
   `plain` for default Spack directory layout (used for larsoft builds)
 * It adds an entry for each of the potential build cache directories (mirrors) create by the job, labeled
 
- build number c for compiler
+   build number c for compiler
 
- build number b for binary
+   build number b for binary
 
- build number e for emergency
+   build number e for emergency
 
 * The mirror config will have entries like these added
 ```
@@ -72,7 +72,7 @@
 
 * The script then issues `spack buildcache sync jenkins-mirror-name scisoft-mirror-name` for each environment and each buildcache type.
  
- The `spack buildcache sync` command handles the updating of the scisoft mirror indices.
+  The `spack buildcache sync` command handles the updating of the scisoft mirror indices.
 
 
 
