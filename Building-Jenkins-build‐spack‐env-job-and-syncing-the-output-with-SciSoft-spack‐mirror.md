@@ -4,7 +4,8 @@
 * The generated environment spack yaml are named by adding the system compiler to the stubs.
 * The job produces three build-cache directories, one for compilers, one for completed env build binaries, and one for failed env build binaries.
 * These builds need to be synced with a directory accessible via a web server. 
-* For the build-spack-env jobs I used a directory under /SciSoft/spack-mirror
+* For the build-spack-env jobs I used a directory under /SciSoft/spack-mirror.
+* The job is parameterized in term of the UPS_SELECTOR variable (see below)
 
 ### Set up Spack install on node with access to SciSoft file system.
 * Add these entries to Spack install mirrors configuration.
@@ -74,5 +75,10 @@
  
   The `spack buildcache sync` command handles the updating of the scisoft mirror indices.
 
-
-
+### Using the Scisoft buildcache mirrors with subsequent build-spack-environment Jenkins jobs
+* Add these parameters to the build-spack-env Jenkins job `SPACK_URI_CACHE` parameter
+```
+scisoft_mirror_binaries|https://scisoft.fnal.gov/scisoft/spack-mirror/spack-binary-cache-$UPS_SELECTOR
+scisoft_mirror_compilers|https://scisoft.fnal.gov/scisoft/spack-mirror/spack-compiler-cache-$UPS_SELECTOR
+```
+  The mirror name is parameterized in terms of the job UPS_SELECTOR parameter.
