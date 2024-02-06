@@ -23,11 +23,15 @@ gcc-13-1-0-gcc-4-8-5                            muse-ext-p052-gcc-13-1-0-cxx20-p
 ```
 
 * Create an environment from the spack.lock file for the built environment. Note the name of the environment subdirectory reflects the restriction on environmnent directory names.
+
   `spack env create muse-ext-p052-slf7-e28-prof tmpddir/mu-3-14-03-gcc-13-1-0-cxx20-prof-gcc-4-8-5/spack.lock`
+
   `cp tmpddir/mu-3-14-03-gcc-13-1-0-cxx20-prof-gcc-4-8-5/spack.yaml spack/spack_version/NULL/var/spack/environments/muse-ext-p052-slf7-e28-prof`
   
 * Install the environment from buildcache
+
   `spack env activate muse-ext-p052-slf7-e28-prof`
+
   `spack install --cache-only`
 
 * The environment subdirectories can alternatively be copied to the the corresponding location for the Spack installation on cvmfs assuming the cvmfs server is in a transaction. In this case it possible to activate the environment directly and install it from buildcache.
