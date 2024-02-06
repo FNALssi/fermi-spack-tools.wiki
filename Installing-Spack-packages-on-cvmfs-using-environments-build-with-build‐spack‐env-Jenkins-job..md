@@ -34,6 +34,7 @@ gcc-13-1-0-gcc-4-8-5                            muse-ext-p052-gcc-13-1-0-cxx20-p
 
   `spack install --cache-only`
 
-* The environment subdirectories can alternatively be copied to the the corresponding location for the Spack installation on cvmfs assuming the cvmfs server is in a transaction. In this case it possible to activate the environment directly and install it from buildcache.
+* Note this only works if the OS on the cvmfs server and the build server are the same. Installing AL9 buildcaches on an SL7 cvmfs server is the topic on another wiki page.
 
+* The environment subdirectories can alternatively be copied to the the corresponding location for the Spack installation on cvmfs assuming the cvmfs server is in a transaction. In this case it possible to activate the environment directly and install it from buildcache.
 
