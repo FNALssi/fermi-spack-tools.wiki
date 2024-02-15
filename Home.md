@@ -25,7 +25,7 @@ The current recommendation is to use our bootstrap script to install spack, for 
 
 Sample session:
 ```
-   $ wget https://github.com/FNALssi/spack-infrastructure/raw/v2.19.0_release/bin/bootstrap
+   $ wget https://github.com/FNALssi/spack-infrastructure/raw/v2.21.0/bin/bootstrap
    $ bash ./bootstrap
    Putting detail log in /tmp/bootstrap32512.log
    Cloning FNALssi spack-infrastructure repository          
