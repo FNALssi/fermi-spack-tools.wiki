@@ -21,5 +21,7 @@ Extensions wanted:
 * linuxexternals -- already rough-drafted, is make_packages_yaml as a spack exension
 * subspack -- make sub-spack as a spack extension (draft started)
 * build_env --  build_spack_env.sh as a spack extension
-* env_buildcache -- make buildcache from packages a) in an environment and b) local to this spack (not upstream)
-* sync_buildcache -- some combination of the buildcache scripts in bin currently(?)
+* Some tool for distributing environments via buildcache:
+    * env_buildcache -- make buildcache from packages a) in an environment and b) local to this spack (not upstream)
+    * sync_buildcache -- some combination of the buildcache scripts in bin currently(?)
+    *spack extension pair  for publishing /installing an environment to/from  a build cache -- it would buildcache create the packages locally, upload them,  and also upload the spack.lock/spack.yaml to some uploaded_envionment directory on the publish, and fetch the spack.{lock,yaml} and create the environment on the install (and optionally install any missing build dependencies?)    It could maybe also deal with a tarball on Jenkins or similar?
