@@ -6,7 +6,7 @@ However, for building software that is going to run in a Grid environment, encou
 We have a more complete Spack Tutorial, done initially for Mu2e [Spack Tutorial.pdf](https://github.com/FNALssi/fermi-spack-tools/files/12662821/Spack.Tutorial.pdf)
 
 
-Getting Started
+## Getting Started
 
 The current recommendation is to use our bootstrap script to install spack, for one of our releases:
 * make an empty directory where you want to place your spack instance
