@@ -23,7 +23,7 @@ The current recommendation is to use our bootstrap script to install spack, for 
 
 Sample session:
 ```
-$ time wget https://raw.githubusercontent.com/FNALssi/fermi-spack-tool>
+$ time wget https://github.com/FNALssi/fermi-spack-tools/raw/v2_21_0/bin/bootstrap
 --2024-08-07 13:38:21--  https://raw.githubusercontent.com/FNALssi/fermi-spack-tools/new_make_spack/bin/bootstrap
 Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 2606:50c0:8002::154, 2606:50c0:8003::154, 2606:50c0:8000::154, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|2606:50c0:8002::154|:443... connected.
