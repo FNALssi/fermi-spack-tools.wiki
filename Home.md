@@ -12,11 +12,10 @@ The current recommendation is to use our bootstrap script to install spack, for 
 * pick a directory path  where you want to place your spack instance
 * fetch a release branch of our bootstrap script with wget or curl, one of
 
-    * [v2.21.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_21_0/bin/bootstrap)
-    * [v2.20.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_20_0/bin/bootstrap)
-    * [v2.19.0_release](https://github.com/FNALssi/spack-infrastructure/raw/v2.19.0_release/bin/bootstrap)
-    * [v2_17_01](https://github.com/FNALssi/spack-infrastructure/raw/v2_17_01_fix/bin/bootstrap)
-    * [v2_17_01_hotfix](https://github.com/FNALssi/spack-infrastructure/raw/v2_17_01_hotfixes/bin/bootstrap)
+    * [v2.23.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_23_0/bin/bootstrap) -- latest, defaults to v0.23.0-fermi
+    * [v2.21.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_21_0/bin/bootstrap) defaults to v0.21.0-fermi
+    * [v2.20.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_20_0/bin/bootstrap) 
+
 * run "bootstrap.sh /path/to/directory" 
 * Get a cup of coffee or your favorite beverage
 * source /path/to/directory/setup-env.sh 
