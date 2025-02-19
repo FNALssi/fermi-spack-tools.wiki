@@ -17,7 +17,7 @@ The current recommendation is to use our bootstrap script to install spack, for 
     * [v2.20.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_20_0/bin/bootstrap) 
     * [fnal-develop](https://github.com/FNALssi/fermi-spack-tools/raw/refs/heads/fnal-develop/bin/bootstrap) 
 
-* run "bootstrap.sh /path/to/directory" 
+* run "bash bootstrap.sh /path/to/directory" 
 * Get a cup of coffee or your favorite beverage
 * source /path/to/directory/setup-env.sh 
 
