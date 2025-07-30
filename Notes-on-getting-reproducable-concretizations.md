@@ -1,3 +1,4 @@
+[Note: this is a DRAFT and subject to change]
 
 Several suggestions on getting large trees like Larsoft and critic, etc. overlappably concretizable (i.e maximally sharing dependencies)
 1. Make all externals `buildable: false` -- only turn it off if they actively prevent concretization
