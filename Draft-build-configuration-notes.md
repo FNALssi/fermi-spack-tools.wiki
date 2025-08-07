@@ -77,11 +77,12 @@ The proposal here is to split the first and last section into separate sections,
 
 art_specs.yaml:
 ```
-specs:
-- art
-- art-root-io
-- canvas
- [...]
+definitions:
+- art_specs:
+  - art
+  - art-root-io
+  - canvas
+  [...]
 ```
 
 art_packages.yaml:
@@ -112,7 +113,10 @@ spack:
   - https://.../art_packages.yaml
   - https://.../larsoft_specs.yaml
   - https://.../larsoft_packages.yaml
-   view: false
+ specs:
+ - $art_specs
+ - $larsoft_specs
+ view: false
  concretizer:
     # timeout: 300
     unify: true
