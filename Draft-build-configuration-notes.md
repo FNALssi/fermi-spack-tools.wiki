@@ -61,7 +61,7 @@ spack:
     [...]
 ```
 
-The recommendation here is to split the first and last section into separate sections, one each for groups like Artists, LArSoft developers, Data Management folks, and experiment software developers.  So for example the Artists would maintain the Critic/Art lists art_specs.yaml and art_prefs.yaml
+The recommendation here is to split the first and last section into separate sections, one each for groups like Artists, LArSoft developers, Data Management folks, and experiment software developers.  So for example the Artists would maintain the Critic/Art lists `art_specs.yaml` and `art_packages.yaml`
 
 art_specs.yaml:
 ```
