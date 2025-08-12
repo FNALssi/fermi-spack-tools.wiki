@@ -20,8 +20,6 @@ Currently the spack.yaml files for building our packages are largely a few secti
 This looks something like:
 ```
 spack:
-  definitions:
-  - compiler: [gcc@=12.5.0]
   specs:
   - art
   - art-root-io
@@ -91,8 +89,6 @@ and the overall spack.yaml file would look like (for a "prof" build)
 
 ```
 spack:
-  definitions:
-  - compiler: ['%gcc@=12.5.0']
   include:
   - https://.../art_specs.yaml
   - https://.../art_packages.yaml
@@ -122,7 +118,7 @@ spack:
       - build_type=RelWithDebInfo
       - cxxstd=20
       prefer:
-      - $compiler
+      - '%gcc@12.5.0'
       target:
       - 'x86_64_v3'
 ```
