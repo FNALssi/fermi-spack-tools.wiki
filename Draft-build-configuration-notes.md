@@ -77,20 +77,17 @@ art_packages.yaml:
 ```
 packages:
   art:
-    prefer:
+    require:
     - '@=3.14.04'
-    - build_type=RelWithDebInfo
-    - cxxstd=20
   boost:
     require:
-    - '+atomic+chrono+exception+filesystem+iostreams+json+math+python+serializ
-ation+stacktrace+test+thread'
+    - '+atomic+chrono+exception+filesystem+iostreams+json+math+python+serialization+stacktrace+test+thread'
     - '@=1.82.0'
-    - 'cxxstd=17'
+    - cxxstd=17
    [...]
 ```
 
-and the overall spack.yaml file would look like
+and the overall spack.yaml file would look like (for a "prof" build)
 
 ```
 spack:
@@ -122,6 +119,8 @@ spack:
         - zlib
       variants:
       - generator=ninja
+      - build_type=RelWithDebInfo
+      - cxxstd=20
       prefer:
       - $compiler
       target:
