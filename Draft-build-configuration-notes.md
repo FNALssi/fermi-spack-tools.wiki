@@ -137,8 +137,11 @@ Getting an initial set of consistent packages is best accomplished by concretizi
 
 ### Splitting out packages for distribution ###
 
-For distribution, we recommend splitting up the monolithic union build into smaller environments based on the _organization_`_specs.yaml` files.  You basically find the list of packages you want in the particular specs.yamls file, get the hashes for those specs from the monolithic union build environment, and `spack add package/hash` those into a distribution environment followed by a "spack install".  This task can be automated with a simple script.   The packages can be `spack buildcache push`-ed into a binary cache, and the `spack.lock` files and related information can be uploaded to a distribution server. 
+For distribution, we recommend splitting up the monolithic union build into smaller environments based on the _organization_`_specs.yaml` files.  You basically find the list of packages you want in the particular specs.yamls file, get the hashes for those specs from the monolithic union build environment, and `spack add package/hash` those into a distribution environment followed by a "spack install".  This task can be automated with a simple script.   The packages can be `spack buildcache push`-ed into a binary cache, and the `spack.lock` files and related information can be uploaded to a distribution server.
 
+The script in Appendix A is one way that the split could be accomplished.
+It is also possible that the Spack `reuse` of environments might yield the same result.
+Appendix B shows how this can be done with `reuse`.
 
 ## Appendix A -- sample split script ##
 
@@ -183,3 +186,7 @@ do
 
 done
 ```
+
+### Appendix B -- splitting with `reuse`
+
+This solution requires a script that creates the several smaller environments we want from the grand unified build.
