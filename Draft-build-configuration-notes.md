@@ -95,7 +95,7 @@ and the overall spack.yaml file would look like
 ```
 spack:
   definitions:
-  - compiler: [gcc@=12.5.0]
+  - compiler: ['%gcc@=12.5.0']
   include:
   - https://.../art_specs.yaml
   - https://.../art_packages.yaml
@@ -123,7 +123,7 @@ spack:
       variants:
       - generator=ninja
       prefer:
-      - '%gcc@=12.5.0'
+      - $compiler
       target:
       - 'x86_64_v3'
 ```
