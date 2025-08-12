@@ -82,6 +82,8 @@ packages:
     - '+atomic+chrono+exception+filesystem+iostreams+json+math+python+serialization+stacktrace+test+thread'
     - '@=1.82.0'
     - cxxstd=17
+    prefer:
+    - '%system_compiler'
    [...]
 ```
 
@@ -90,15 +92,39 @@ and the overall spack.yaml file would look like (for a "prof" build)
 ```
 spack:
   include:
-  - https://.../art_specs.yaml
-  - https://.../art_packages.yaml
-  - https://.../larsoft_specs.yaml
-  - https://.../larsoft_packages.yaml
- specs:
- - $art_specs
- - $larsoft_specs
- view: false
- concretizer:
+  - path: https://spack-cache-1.fnal.gov/binaries/test_configs/art_specs.yaml
+    sha256: 747483ad0891a131ec1556652dcfc45aeaa216bcf418be5ef44a5c8c38cd28a0
+  - path: https://spack-cache-1.fnal.gov/binaries/test_configs/art_packages.yaml
+    sha256: 8859e9975e2d5664d3746f3daa9c1a2d00b2543bdcd20228bbb05cda142f77c0
+  - path: https://spack-cache-1.fnal.gov/binaries/test_configs/larsoft_specs.yaml
+    sha256: f95acbb477f080f47dd5cbcd322f67f23f9ee26fe2d337892a4fe6f4c4cb3bb0
+  - path: https://spack-cache-1.fnal.gov/binaries/test_configs/larsoft_packages.yaml
+    sha256: 342549645ef2e9b4067996a2fab1fa697d7b9f2c2af670c6f02cf3709edca9fc
+  - path: https://spack-cache-1.fnal.gov/binaries/test_configs/fife_specs.yaml
+    sha256: 98eca35ee2c73f430eba2504b5b3dffac307fdde5a65fa6796b52b78530ac035
+  - path: https://spack-cache-1.fnal.gov/binaries/test_configs/fife_packages.yaml
+    sha256: a57ef0f821b909ea20c554288561437cc495cb04da1e07537994cb848fa0ab34
+  specs:
+    - $art_specs
+    - $fife_specs
+    - $larsoft_specs
+  toolchains:
+    build_compiler:
+    - spec: '%c=gcc@=12.5.0'
+      when: '%c'
+    - spec: '%cxx=gcc@=12.5.0'
+      when: '%cxx'
+    - spec: '%fortran=gcc@=12.5.0'
+      when: '%fortran'
+    system_compiler:
+    - spec: '%c=gcc@:12'
+      when: '%c'
+    - spec: '%cxx=gcc@:12'
+      when: '%cxx'
+    - spec: '%fortran=gcc@:12'
+      when: '%fortran'
+  view: false
+  concretizer:
     # timeout: 300
     unify: true
     reuse:
@@ -118,9 +144,12 @@ spack:
       - build_type=RelWithDebInfo
       - cxxstd=20
       prefer:
-      - '%gcc@12.5.0'
+      - '%system_compiler'
       target:
-      - 'x86_64_v3'
+      - x86_64_v3
+    # override system external in packages.yaml for hwloc
+    hwloc:
+      externals:: []
 ```
 
 The idea being that the various organizations xxx_specs.yaml and xxx_packages.yaml would be available as URLs (preferably github URLs under version control somewhere) and the actual spack.yaml file in a build environment would be basically just this long, and could be modified for custom compiler or target choices for custom builds of the same releases, etc.
