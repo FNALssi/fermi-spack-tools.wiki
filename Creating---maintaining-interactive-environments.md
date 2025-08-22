@@ -1,0 +1,49 @@
+
+In Spack, we often want to create environments that users will use interactively for a given purpose; it may contain multiple packages built from different sources.  THis is my recommended procedure for doing so, assuming that the built packages involved are already installed in your Spack instance, either by `spack install` or `spack buildcache install`.
+
+These environments can be created initially by `spack env create`-ing an environment with a unique name,  `spack add`-ing specific packages by build hash and doing a `spack install`, and finally symlinking to the environment a name for end users, something like "hypot_current_almalinux9" for the current hypot experiment environment for that OS.
+
+```
+spack env create unique_name_1
+spack env activate unique_name_1
+spack add package1/hash1
+spack add package2/hash2
+...
+spack install
+spack cd --env
+cd ..
+ln -s unique_name_1 hypot_current_almalinux9
+```
+
+As time goes on, one frequently wants to install updated versions of various packages in these environments for users to use.
+You can first replicate the environment, and modify the copy, test it, and then move where the symlink points.
+
+To replicate the environment, 
+
+```
+spack env activate unique_name_1
+spack cd --env
+spack env create unique_name_2 spack.lock
+spack env activate unique_name_2 
+```
+
+Then to modify the environment:
+
+```
+spack env activate unique_name_2 
+spack remove package/oldhash
+spack add package/newhash
+spack install
+```
+
+Now you can test that environment, and make sure it meets your needs, and finally
+
+```
+spack cd --env
+cd ..
+rm hypot_current_almalinux9
+ln -s hypot_current_almalinux9 unique_name_2
+```
+
+
+
