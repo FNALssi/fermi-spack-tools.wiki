@@ -44,6 +44,12 @@ cd ..
 rm hypot_current_almalinux9
 ln -s hypot_current_almalinux9 unique_name_2
 ```
+We leave the old uniquely named environment there for some time, in case we need to fall back, or a specific user
+needs to fall back to the previous one.
 
+Background:
 
+This approach works well if the hashed packages involved have already been built with consistent dependencies.
+If not, the `spack install` will fail with version conflicts.  
 
+The thinking behind the new-environments-plus-symlinks approach is that it lets the user setup a consistently named entity, but let you easily fall back to a previous state if a new version is problematic..  You could just keep one environment actually named hypot_current_almalinux9, and remove/add packages from it; but it is (1) harder to fall back to a previous good setup and (2) doesn't have  a time window where the environment not fully functional.  It does however use marginally more space, and leave behind old environments that need cleanup eventually.
