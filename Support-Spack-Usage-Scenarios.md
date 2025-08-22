@@ -1,0 +1,47 @@
+This page provides descriptions of a variety of Spack usage scenarios that CSAID intends to support.
+They are grouped by role.
+We do not attempt to list every possible task for each role.
+Our goal is to provide enough scenarios that the way to work on other scenarios is clear by analogy.
+
+# Experiment developer
+
+These means a member an experiment, working on code from the experiment and possibly other code upon which the experiment's code depends.
+
+## 1. Development of new experiment code (only).
+
+## 2. Development of new experiment code and *larsoft* code.
+
+# *larsoft* developer
+
+This means someone working *larsoft* code and possibly other code upon which *larsoft* depends, but not working on experiment code.
+
+## 1. Development of new *larsoft* code (only)
+
+## 2. Development of new *larsoft* and *art* code
+
+# *art* developer
+
+This means someone working on *art* code and possibly other code upon which *art* depends, but not code from higher-level layers of the system.
+
+## 1. Development of *art* code (only)
+
+## 2. Development of *art* code *root* code.
+
+# Experiment release manager
+
+## 1. Building and distributing a new experiment release based upon an existing *larsoft* release
+
+# SciSoft release manager
+
+## 1. Building and distributing of a new *larsoft* release based on an existing *art* release
+
+## 2. Building and distributing of a new *art* release based on an existing *fife* release
+
+## 3. Building and distributing a new *substrate* release
+
+***
+
+# DAQ roles?
+
+Should we add some DAQ-related roles and scenarios here, at a similar level of details to what is above?
+Anything that makes use of the releases of shared infrastructure code we will be making with Spack is reasonable to include.
