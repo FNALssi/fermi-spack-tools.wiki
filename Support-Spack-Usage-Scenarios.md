@@ -31,6 +31,8 @@ This means someone working on *art* code and possibly other code upon which *art
 
 ## 1. Building and distributing a new experiment release based upon an existing *larsoft* release
 
+## 2. Distributing a new config file release (I.e. ifdh_config) that _overrides_ the one shipped with existing installs
+
 # SciSoft release manager
 
 ## 1. Building and distributing of a new *larsoft* release based on an existing *art* release
@@ -38,6 +40,10 @@ This means someone working on *art* code and possibly other code upon which *art
 ## 2. Building and distributing of a new *art* release based on an existing *fife* release
 
 ## 3. Building and distributing a new *substrate* release
+
+# Data Management Tool Developer
+
+## 1. Building and distributing a new DM tool release (I.e. sam-web-client, metacat) compatible with an existing experiment code release
 
 ***
 
