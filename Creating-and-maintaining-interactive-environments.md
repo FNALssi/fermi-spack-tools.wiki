@@ -1,5 +1,5 @@
 
-In Spack, we often want to create environments that users will use interactively for a given purpose; it may contain multiple packages built from different sources.  THis is my recommended procedure for doing so, assuming that the built packages involved are already installed in your Spack instance, either by `spack install` or `spack buildcache install`.
+In Spack, we often want to create environments that users will use interactively for a given purpose; it may contain multiple packages built from different sources.  THis is my recommended procedure for doing so, assuming that the built packages involved are already installed in your Spack instance, either by `spack install` or `spack buildcache install`, or are installed in an upstream repository.
 
 These environments can be created initially by `spack env create`-ing an environment with a unique name,  `spack add`-ing specific packages by build hash and doing a `spack install`, and finally symlinking to the environment a name for end users, something like "hypot_current_almalinux9" for the current hypot experiment environment for that OS.
 
