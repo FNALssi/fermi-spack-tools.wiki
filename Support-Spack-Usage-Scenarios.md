@@ -45,6 +45,8 @@ This means someone working on *art* code and possibly other code upon which *art
 
 ## 1. Building and distributing a new DM tool release (I.e. sam-web-client, metacat) compatible with an existing experiment code release
 
+## 2. Distributing a new config file package (I.e. ifdhc_config) that _overrides_ the existing installation
+
 ***
 
 # DAQ roles?
