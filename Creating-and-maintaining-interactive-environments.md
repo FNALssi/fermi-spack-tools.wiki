@@ -42,10 +42,11 @@ Now you can test that environment, and make sure it meets your needs, and finall
 spack cd --env
 cd ..
 rm hypot_current_almalinux9
-ln -s hypot_current_almalinux9 unique_name_2
+ln -s unique_name_2 hypot_current_almalinux9
 ```
 We leave the old uniquely named environment there for some time, in case we need to fall back, or a specific user
-needs to fall back to the previous one.
+needs to fall back to the previous one, or just because someone may have been in the middle of using it when we
+setup the new one.
 
 Background:
 
