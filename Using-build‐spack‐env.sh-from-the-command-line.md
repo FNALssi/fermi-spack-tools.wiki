@@ -25,7 +25,7 @@ git clone https://github.com/FNALssi/fermi-spack-tools
 --fermi-spack-tools-version=main '--spack-repo=https://github.com/FNALssi/fnal_art|larsoft-build' \
 '--spack-repo=https://github.com/art-daq/artdaq-spack|develop' '--spack-repo=https://github.com/Mu2e/mu2e-spack|main' \
 --cache-write-binaries=roots --no-view /scratch/workspace/SE-667/label1/gcc-11.4.1/bundle/gcc@12.2.0-gcc@11.4.1.yaml \
-/scratch/workspace/SE-667/label1/gcc-11.4.1/bundle/larsoft@09.81.00-gcc@12.2.0-cxx17-prof-gcc@11.4.1.yaml
+/scratch/workspace/SE-667/label1/gcc-11.4.1/bundle/larsoft@10.09.00-gcc@12.2.0-cxx17-prof-gcc@11.4.1.yaml
 ```
 
 # Building mu2e environment:
