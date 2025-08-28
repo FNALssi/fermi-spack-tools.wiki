@@ -1,7 +1,7 @@
 To build our software tools in the most reusable fashion, we will need information from the folks responsible
 for experiment software bundles, data management tools, etc. of what packages they will need to build against it. 
 This would most usefully be provided in the form in which it would be used, two yaml files:
-* exp_specs.yaml and 
+* exp_specs.yaml
 * exp_packages.yaml
 
 to be described below.  We would request that updated versions of these be made available
