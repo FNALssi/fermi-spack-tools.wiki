@@ -4,7 +4,7 @@ This would most usefully be provided in the form in which it would be used, two 
 * _exp_`_specs.yaml`
 * _exp_`_packages.yaml`
 
-to be described below.  We would request that updated versions of these be made available
+(where _exp_ is the experiment or group name) to be described below.  We would request that updated versions of these be made available
 for new releases that are coming out.  They would be best provided in a GitHub repository or similar, where
 current and past tagged versions could be fetched via URL. 
 
