@@ -8,6 +8,8 @@ This would most usefully be provided in the form in which it would be used, two 
 for new releases that are coming out.  They would be best provided in a GitHub repository or similar, where
 current and past tagged versions could be fetched via URL. 
 
+[ need something here about updating recipes for new dependencies ]
+
 ### _exp_`_specs.yaml`
 
 This file provides a spack.yaml `definition:` block that gives a definition for _exp_`_specs` which is a list of the top-level packages that need to be included.  This should be the list of root packages whose dependencies include all the software the experiment maintains that would need to be compatible with builds of Art, Larsoft, etc.  So for example, the `dune_specs.yaml` file might look like:
