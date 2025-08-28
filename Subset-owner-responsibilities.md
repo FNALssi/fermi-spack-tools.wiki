@@ -7,7 +7,7 @@ current and past versions could be fetched via URL.
 
 ### exp_specs.yaml
 
-This file provides a spack.yaml `definition:` block that gives a definition for exp_specs which is a list of the top-level packages that need to be included. So for example, the `dune_specs.yaml` file might look like:
+This file provides a spack.yaml `definition:` block that gives a definition for exp_specs which is a list of the top-level packages that need to be included.  This should be the list of root packages whose dependencies include all the software the experiment maintains that would need to be compatible with builds of Art, Larsoft, etc.  So for example, the `dune_specs.yaml` file might look like:
 
 ```
 definitions:
@@ -18,8 +18,8 @@ definitions:
 
 ### exp_packages.yaml
 
-This file will be a Spack packages.yaml file that lists required flags and versions of packages.  It will probably list all of the experiment or group specific packages and their currently preferred versions, as well as any variants that should be enabled or disabled,
-etc.   So for example the `dune_packages.yaml` might look like:
+This file will be a Spack packages.yaml file that lists required flags and versions of packages.  It will probably list all of the experiment or group maintained packages, their currently preferred versions, as well as any variants that should be enabled or disabled,
+etc. as well as needed compiler if the package only builds with a particular compiler.   So for example the `dune_packages.yaml` might look like:
 
 ```
 packages:
@@ -75,10 +75,8 @@ packages:
     require: 
     - '@=10_08_02d00' 
   artdaq-core:
-    prefer:
+    require:
     - '@v3_10_03'
     - build_type=RelWithDebInfo
     - cxxstd=20
-
-
 ```
