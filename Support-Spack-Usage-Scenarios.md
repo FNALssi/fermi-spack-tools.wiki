@@ -37,6 +37,13 @@ This means someone working on *art* code and possibly other code upon which *art
 
 ## 1. Building and distributing of a new *larsoft* release based on an existing *art* release
 
+- LArSoft's `larsoft_specs.yaml` and `larsoft_packages.yaml` files reside in a repository
+    - When creating a new LArSoft release, the release manager will use a tagged version of those files
+    - The release manager will also use tagged versions of lower-down configurations (e.g. `art_specs.yaml` and `art_packages.yaml`)
+
+- LArSoft's `larsoft_packages.yaml` includes tagged versions of LArSoft packages
+- Each experiment's `<exp>_package.yaml` file includes only `@develop` versions
+
 ## 2. Building and distributing of a new *art* release based on an existing *fife* release
 
 ## 3. Building and distributing a new *substrate* release
