@@ -177,15 +177,29 @@ Experiments who want to build their experiment code against LarSoft or Art, etc.
   * download the larsoft_spack.lock file from [TBD currently file://scratch/mengel/bc_1.0/spack_locks]
   * spack env create install_larsoft larsoft_spack.lock
   * spack -e install_larsoft install 
+* similarly install the `environment_spack.lock` into an `install_environment` environment. 
 * create and activate build environment with --include-concrete of that environment
-  * spack env create --include-concrete install_larsoft build_dune 
-  * spack env activate build_dune
-  * spack cd --env
+  * `spack env create --include-concrete install_larsoft build_dune `
+  * `spack env activate build_dune`
+  * `spack cd --env`
 * now edit the spack.yaml to look like the following:
 
 ```
+spack:
+  include:
+  - dune_specs.yaml
+  - dune_packages_10_09_00d00.yaml
+  specs: 
+  - $dune_specs
+  view: true
+  concretizer:
+    unify: true
+  include_concrete:
+  - /scratch/mengel/exp_demo_1.0/var/spack/environments/larsoft_install
+```
+* You should now be able to `spack concretize `and `spack install` your dune environment.
 
-
+where the dune_packages....yaml file is the set split out 
 
 ## Appendix A -- sample split script ##
 
