@@ -25,10 +25,10 @@ If you want to install the environment from buildcaches, create the environments
 
 If you want to install from scratch, create the environments with:
 
-spack env create gcc-12 gcc-12-5-0-gcc-11.yaml
+`spack env create gcc-12 gcc-12-5-0-gcc-11.yaml`
 
-spack -e gcc-12 install
+`spack -e gcc-12 install`
 
-spack env create larsoft-10-09-00 larsoft-10-09-gcc-12-5-0-cxx17-prof-gcc11.yaml
+`spack env create larsoft-10-09-00 larsoft-10-09-gcc-12-5-0-cxx17-prof-gcc11.yaml`
 
-spack -e larsoft-10-09-00 install
+`spack -e larsoft-10-09-00 install`
