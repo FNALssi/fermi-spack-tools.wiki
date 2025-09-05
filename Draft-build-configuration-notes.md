@@ -168,6 +168,25 @@ The script in Appendix A is one way that the split could be accomplished.
 It is also possible that the Spack `reuse` of environments might yield the same result.
 Appendix B shows how this can be done with `reuse`.
 
+## Experiment software builds ##
+
+Experiments who want to build their experiment code against LarSoft or Art, etc. should 
+* setup a Spack build instance (i.e. one made with `bootstrap --with-padding`)
+* install and configure (with `spack compiler find`) needed compilers and
+* install the needed larsoft bundle via spack.lock file:
+  * download the larsoft_spack.lock file from [TBD currently file://scratch/mengel/bc_1.0/spack_locks]
+  * spack env create install_larsoft larsoft_spack.lock
+  * spack -e install_larsoft install 
+* create and activate build environment with --include-concrete of that environment
+  * spack env create --include-concrete install_larsoft build_dune 
+  * spack env activate build_dune
+  * spack cd --env
+* now edit the spack.yaml to look like the following:
+
+```
+
+
+
 ## Appendix A -- sample split script ##
 
 Although the split operation here should probably be built into a Spack extension; the following script will auto-split
