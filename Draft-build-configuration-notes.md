@@ -173,7 +173,7 @@ Appendix B shows how this can be done with `reuse`.
 Experiments who want to build their experiment code against LarSoft or Art, etc. should 
 * setup a Spack build instance (i.e. one made with `bootstrap --with-padding`)
 * install and configure (with `spack compiler find`) needed compilers and
-* install the needed larsoft bundle via spack.lock file:
+* install the needed larsoft environment  via spack.lock file:
   * download the larsoft_spack.lock file from [TBD currently file://scratch/mengel/bc_1.0/spack_locks]
   * spack env create install_larsoft larsoft_spack.lock
   * spack -e install_larsoft install 
