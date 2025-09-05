@@ -9,7 +9,7 @@
 
 `git clone -b fnal-v1.0-2025-07-29 https://github.com/FNALssi/fermi-spack-tools.git`
 
-`fermi-spack-tools/bin/bootstrap –fermi-spack-tools-release fnal-v1.0-2025-07-29 –spack_release fnal-v1.0.0 spack-instalation`
+`fermi-spack-tools/bin/bootstrap --fermi-spack-tools-release fnal-v1.0-2025-07-29 --spack_release fnal-v1.0.0 spack-instalation`
 
 `source spack-installation/setup_env.sh`
 
