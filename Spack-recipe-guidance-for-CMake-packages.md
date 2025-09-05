@@ -1,5 +1,7 @@
 _[DRAFT]_
 
+This page provides guidelines for creating (and maintaining) Spack recipes that correspond to experiment-owned, CMake-based packages. 
+
 ## `CMakeLists.txt` files
 
 1. CMakeList.txt files should contain the `find_package` calls for any libraries directly used by the package.
