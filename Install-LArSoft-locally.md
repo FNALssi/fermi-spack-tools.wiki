@@ -1,6 +1,9 @@
 curl -OL https://scisoft.fnal.gov/scisoft/bundles/gcc/v12_5_0/buildcfg/gcc-12-5-0-gcc-11.yaml
+
 curl -OL https://scisoft.fnal.gov/scisoft/bundles/gcc/v12_5_0/manifest/gcc-12-5-0-gcc-11-almalinux9-x86_64_v2.json
+
 curl -OL https://scisoft.fnal.gov/scisoft/bundles/larsoft/v10_09_00/buildcfg/larsoft-10-09-00-gcc-12-5-0-cxx17-prof-gcc-11.yaml
+
 curl -OL https://scisoft.fnal.gov/scisoft/bundles/larsoft/v10_09_00/manifest/larsoft-10-09-00-gcc-12-5-0-cxx17-prof-gcc-11-almalinux9-x86_64_v2.json
 
 
