@@ -168,7 +168,36 @@ The script in Appendix A is one way that the split could be accomplished.
 It is also possible that the Spack `reuse` of environments might yield the same result.
 Appendix B shows how this can be done with `reuse`.
 
-## Experiment software builds ##
+## Experiment software builds With CVMFS ##
+
+Experiments who want to build their experiment code against LarSoft or Art, etc. should 
+* setup a Spack build instance 
+  * `spack subspack --with-padding /my/build/area`
+  * `source /my/build/area/setup-env.sh`
+* create and activate build environment with --include-concrete of a /cvmfs larsoft environment
+  * `spack env create --include-concrete installed_larsoft build_dune `
+  * `spack env activate build_dune`
+  * `spack cd --env`
+* now edit the spack.yaml to look like the following:
+
+```
+spack:
+  include:
+  - dune_specs.yaml
+  - dune_packages_10_09_00d00.yaml
+  specs: 
+  - $dune_specs
+  view: true
+  concretizer:
+    unify: true
+  include_concrete:
+  - /scratch/mengel/exp_demo_1.0/var/spack/environments/larsoft_install
+```
+* You should now be able to `spack concretize `and `spack install` your dune environment.
+
+where the dune_packages....yaml file is the set split out 
+
+## Experiment software builds  Without CVMFS ##
 
 Experiments who want to build their experiment code against LarSoft or Art, etc. should 
 * setup a Spack build instance (i.e. one made with `bootstrap --with-padding`)
