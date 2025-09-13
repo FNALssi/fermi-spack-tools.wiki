@@ -192,6 +192,19 @@ spack:
     unify: true
   include_concrete:
   - /scratch/mengel/exp_demo_1.0/var/spack/environments/larsoft_install
+  packages:
+    all:
+      providers:
+        libc:
+        - glibc
+        'zlib-api:':
+        - zlib
+      variants:
+      - generator=ninja
+      prefer:
+      - '%gcc@=12.5.0'
+      target:
+      - 'x86_64_v3'
 ```
 * You should now be able to `spack concretize `and `spack install` your dune environment.
 
