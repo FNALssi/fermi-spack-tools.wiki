@@ -6,7 +6,11 @@ DRAFT Notes on how we should(?) do configuring of compatible Spack builds for CS
 
 ### Types of environments Used ###
 
-We will use Spack [environments](https://spack.readthedocs.io/en/latest/replace_conda_homebrew.html#spack-environments) for three different purposes: build, distribution, and usage.  Build environments will be used to actually compile the software; distribution environments will collect subsets of that build for distribution and provde a spack.lock file which can be uploaded to a distribution node and used to distribute that subset together. Usage environments will be created in places like /cvmfs with possibly mixtures of different distribution environments for end users to `spack activate` to access their software. This document will discuss each of these environments, and especially focus on the large build environments needed for getting consistent sets of packages for the process. 
+We will use Spack [environments](https://spack.readthedocs.io/en/latest/replace_conda_homebrew.html#spack-environments) for three different purposes: 
+* build, 
+* distribution, and 
+* usage.  
+Build environments will be used to actually compile the software and will be configured with directory paddning to facilitate redistribution, etc.  Distribution environments will collect subsets of that builds for distribution and provide a spack.lock file which can be uploaded to a distribution node and used to distribute that subset together. Usage environments will be created in places like /cvmfs with mixtures of different distribution environments for end users to `spack activate` to access their software. This document will discuss each of these environments, and especially focus on the large build environments needed for getting consistent sets of packages for the process. 
 
 The initial build environments will be large, and contain as many CSAID supported packages used by experiments as are feasible, so as to let the Spack concretizer find consistent solutions. This document will also describe how to partition the parts of this large environment configuration  into sections that can be cooperatively maintained by the appropriate development groups, combined via include: directives. 
 
