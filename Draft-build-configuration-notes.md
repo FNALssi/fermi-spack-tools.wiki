@@ -96,6 +96,21 @@ and the overall spack.yaml file would look like (for a "prof" build)
 
 ```
 spack:
+  toolchains:
+    build_compiler:
+    - spec: '%c=gcc@=12.5.0'
+      when: '%c'
+    - spec: '%cxx=gcc@=12.5.0'
+      when: '%cxx'
+    - spec: '%fortran=gcc@=12.5.0'
+      when: '%fortran'
+    system_compiler:
+    - spec: '%c=gcc@:12'
+      when: '%c'
+    - spec: '%cxx=gcc@:12'
+      when: '%cxx'
+    - spec: '%fortran=gcc@:12'
+      when: '%fortran'
   include:
   - path: https://spack-cache-1.fnal.gov/binaries/test_configs/art_specs.yaml
     sha256: 747483ad0891a131ec1556652dcfc45aeaa216bcf418be5ef44a5c8c38cd28a0
@@ -113,21 +128,6 @@ spack:
     - $art_specs
     - $fife_specs
     - $larsoft_specs
-  toolchains:
-    build_compiler:
-    - spec: '%c=gcc@=12.5.0'
-      when: '%c'
-    - spec: '%cxx=gcc@=12.5.0'
-      when: '%cxx'
-    - spec: '%fortran=gcc@=12.5.0'
-      when: '%fortran'
-    system_compiler:
-    - spec: '%c=gcc@:12'
-      when: '%c'
-    - spec: '%cxx=gcc@:12'
-      when: '%cxx'
-    - spec: '%fortran=gcc@:12'
-      when: '%fortran'
   view: false
   concretizer:
     # timeout: 300
