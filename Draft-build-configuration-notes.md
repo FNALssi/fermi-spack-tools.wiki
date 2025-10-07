@@ -207,7 +207,7 @@ spack:
       variants:
       - generator=ninja
       prefer:
-      - '%gcc@=12.5.0'
+      - '%build_compiler'
       target:
       - 'x86_64_v3'
 ```
