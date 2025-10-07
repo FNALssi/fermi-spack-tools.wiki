@@ -149,7 +149,7 @@ spack:
       - build_type=RelWithDebInfo
       - cxxstd=20
       prefer:
-      - '%system_compiler'
+      - '%build_compiler'
       target:
       - x86_64_v3
     # override system external in packages.yaml for hwloc
