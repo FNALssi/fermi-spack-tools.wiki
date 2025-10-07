@@ -58,15 +58,15 @@
 * The mirror config will have entries like these added
 ```
   gcc-11.4.1-668c:
-    url: https://buildmaster.fnal.gov/buildmaster/view/spack/job/build-spack-env/668/label1=gcc-11.4.1/artifact/copyBack/spack-compiler-cache
+    url: https://buildmaster.fnal.gov/buildmaster/job/build-spack-env/668/label1=gcc-11.4.1/artifact/copyBack/spack-compiler-cache
     binary: true
     source: false
   gcc-11.4.1-668b:
-    url: https://buildmaster.fnal.gov/buildmaster/view/spack/job/build-spack-env/668/label1=gcc-11.4.1/artifact/copyBack/spack-binary-cache/
+    url: https://buildmaster.fnal.gov/buildmaster/job/build-spack-env/668/label1=gcc-11.4.1/artifact/copyBack/spack-binary-cache/
     binary: true
     source: false
   gcc-11.4.1-668e:
-    url: https://buildmaster.fnal.gov/buildmaster/view/spack/job/build-spack-env/668/label1=gcc-11.4.1/artifact/copyBack/spack-emergency-cache/
+    url: https://buildmaster.fnal.gov/buildmaster/job/build-spack-env/668/label1=gcc-11.4.1/artifact/copyBack/spack-emergency-cache/
     binary: true
     source: false
 ```
