@@ -3,21 +3,33 @@ They are grouped by role.
 We do not attempt to list every possible task for each role.
 Our goal is to provide enough scenarios that the way to work on other scenarios is clear by analogy.
 
-# Experiment developer
+# Required initial concretization and build.
 
-These means a member an experiment, working on code from the experiment and possibly other code upon which the experiment's code depends.
+To simulate the usage scenarios we want to support we first need a "base environment" containing:
 
-## 1. Development of new experiment code (only).
+1. a specified version of *larsoft* (and thus a specified version of *art*)
+2. the development version of each supported experiment (to ensure all the right dependencies are built, and that experiments will be able to use the built *larsoft* for experiment code development).
 
-## 2. Development of new experiment code and *larsoft* code.
+## Rules for creating the global concretization and build
 
-# *larsoft* developer
+### In the environment configuration (spack.yaml) file
 
-This means someone working *larsoft* code and possibly other code upon which *larsoft* depends, but not working on experiment code.
+1. The compiler version we want as a default should be specified in an *all* section, using *require*, as "%c,cxx=gcc@12.5.0"
+2. The target architecture should be specified in an *all* section as "x86_64_v3".
+3. The *variants* key should include "generator=ninja".
 
-## 1. Development of new *larsoft* code (only)
+### In the packages.yaml file
 
-## 2. Development of new *larsoft* and *art* code
+1. The versions of *art* and *larsoft* used for the previous exercise are good.
+2. No package constraints should use *prefer*.
+3. Packages with specified version numbers should be *required*.
+4. Non-default variants should be *required*.
+5. Because we care about the compiler version it should be *required*.
+6. The bootstrap script already marks the appropriate packages as *external*; no additions should be except as listed below.
+
+### Rules for experiment package files
+
+1. No package file should contain an *all* key (because we do not want them to override the global concretization).
 
 # *art* developer
 
@@ -27,11 +39,28 @@ This means someone working on *art* code and possibly other code upon which *art
 
 ## 2. Development of *art* code *root* code.
 
-# Experiment release manager
+# Data Management Tool Developer
 
-## 1. Building and distributing a new experiment release based upon an existing *larsoft* release
+## 1. Building and distributing a new DM tool release (I.e. sam-web-client, metacat) compatible with an existing experiment code release
 
-## 2. Distributing a new config file release (I.e. ifdh_config) that _overrides_ the one shipped with existing installs
+## 2. Distributing a new config file package (I.e. ifdhc_config) that _overrides_ the existing installation
+(aka "Fun with `spack deprecate`")
+
+# *larsoft* developer
+
+This means someone working *larsoft* code and possibly other code upon which *larsoft* depends, but not working on experiment code.
+
+## 1. Development of new *larsoft* code (only)
+
+## 2. Development of new *larsoft* and *art* code
+
+# Experiment developer
+
+These means a member an experiment, working on code from the experiment and possibly other code upon which the experiment's code depends.
+
+## 1. Development of new experiment code (only).
+
+## 2. Development of new experiment code and *larsoft* code.
 
 # SciSoft release manager
 
@@ -48,13 +77,12 @@ This means someone working on *art* code and possibly other code upon which *art
 
 ## 3. Building and distributing a new *substrate* release
 
-# Data Management Tool Developer
+# Experiment release manager
 
-## 1. Building and distributing a new DM tool release (I.e. sam-web-client, metacat) compatible with an existing experiment code release
+## 1. Building and distributing a new experiment release based upon an existing *larsoft* release
 
-## 2. Distributing a new config file package (I.e. ifdhc_config) that _overrides_ the existing installation
-(aka "Fun with `spack deprecate`")
-***
+## 2. Distributing a new config file release (I.e. ifdh_config) that _overrides_ the one shipped with existing installs
+
 
 # DAQ roles?
 
