@@ -14,17 +14,17 @@ To simulate the usage scenarios we want to support we first need a "base environ
 
 ### In the environment configuration (spack.yaml) file
 
-1. The compiler version we want as a default should be specified in an *all* section, using *require*, as "%c,cxx=gcc@12.5.0"
+1. The compiler version we want as a default should be specified in an *all* section, using *require:*, (or "prefer:" if multiple compilers are being used -- mengel) as "%c,cxx=gcc@12.5.0"
 2. The target architecture should be specified in an *all* section as "x86_64_v3".
-3. The *variants* key should include "generator=ninja".
+3. The *variants* key should include "generator=ninja" (and "cxxstd=20" ? (still testing) -- mengel) 
 
 ### In the packages.yaml file
 
 1. The versions of *art* and *larsoft* used for the previous exercise are good.
-2. No package constraints should use *prefer*.
+2. No package constraints should use *prefer* (not convinced this is feasible, may be needed for multiple compilers currently -- mengel).
 3. Packages with specified version numbers should be *required*.
 4. Non-default variants should be *required*.
-5. Because we care about the compiler version it should be *required*.
+5. Because we care about the compiler version it should be *required* (not convinced this is feasible, "prefer" may be needed for multiple compilers currently -- mengel).
 6. The bootstrap script already marks the appropriate packages as *external*; no additions should be except as listed below.
 
 ### Rules for experiment package files
