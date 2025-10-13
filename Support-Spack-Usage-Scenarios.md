@@ -66,12 +66,16 @@ These means a member an experiment, working on code from the experiment and poss
 
 ## 1. Building and distributing of a new *larsoft* release based on an existing *art* release
 
+- LArSoft releases are made via Spack environments.
 - LArSoft's `larsoft_specs.yaml` and `larsoft_packages.yaml` files reside in a repository
     - When creating a new LArSoft release, the release manager will use a tagged version of those files
     - The release manager will also use tagged versions of lower-down configurations (e.g. `art_specs.yaml` and `art_packages.yaml`)
 
 - LArSoft's `larsoft_packages.yaml` includes tagged versions of LArSoft packages
 - Each experiment's `<exp>_package.yaml` file includes only `@develop` versions
+- After tagging each LArSoft package with its new version (for a given LArSoft release)
+    - The corresponding Spack recipes are updated with the new versions
+    - The repository containing the Spack recipes is tagged with a version number corresponding to the LArSoft release
 
 ## 2. Building and distributing of a new *art* release based on an existing *fife* release
 
