@@ -16,7 +16,8 @@ To simulate the usage scenarios we want to support we first need a "base environ
 
 1. The compiler version we want as a default should be specified in an *all* section, using *require:*, (or "prefer:" if multiple compilers are being used -- mengel) as "%c,cxx=gcc@12.5.0"
 2. The target architecture should be specified in an *all* section as "x86_64_v3".
-3. The *variants* key should include "generator=ninja" (and "cxxstd=20" ? (still testing) -- mengel) 
+3. The *variants* key should include "generator=ninja"
+4. The *variants* key should include "cxxstd=17"
 
 ### In the packages.yaml file
 
