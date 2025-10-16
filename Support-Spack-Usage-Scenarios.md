@@ -14,7 +14,7 @@ To simulate the usage scenarios we want to support we first need a "base environ
 
 ### In the environment configuration (spack.yaml) file
 
-1. The compiler version(s) we want should be specified as *toolchains:* stanzas, with a default toolchain specified in an *all* section, using *require:*, (or *prefer:* if multiple compilers are being used). as shown below.
+1. The compiler version(s) we want should be specified as *toolchains:* stanzas, with a default compiler toolchain specified in an *all* section, using *require:*, (or *prefer:* if multiple compilers are being used).
 2. The target architecture should be specified in an *all* section as "x86_64_v3".
 3. The *variants* key should include "generator=ninja"
 4. The *variants* key should include "cxxstd=17"
