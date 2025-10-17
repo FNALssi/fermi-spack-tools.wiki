@@ -3,7 +3,11 @@ They are grouped by role.
 We do not attempt to list every possible task for each role.
 Our goal is to provide enough scenarios that the way to work on other scenarios is clear by analogy.
 
+
 # Required initial concretization and build.
+
+The current aim is to get to a build and distribution candidate for LArSoft.
+Thus we will not include Mu2e code in this solve.
 
 To simulate the usage scenarios we want to support we first need a "base environment" containing:
 
