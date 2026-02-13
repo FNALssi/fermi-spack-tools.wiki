@@ -9,7 +9,5 @@ where a different branch might be desired for a particular repository in the two
 
 So to regain the status of having a single source of truth for the recipe repositories, the following changes are proposed:
 * remove the recipe repositories from `make_spack`'s list of things to checkout
-* create the `repos.yaml` file in the `$SPACK_ROOT/etc/spack/site` scope directory, either by
-   * generating it from `make_spack` or
-   * checking it out from a new config repository (preferred?)
+* create the `repos.yaml`, 'config.yaml', 'mirrors.yaml', etc.  the `$SPACK_ROOT/etc/spack/site` scope directory, by copying from a template directory in fermi-spack-tools, rather than checking out a repository in /etc/spack. 
 * use `spack repo update` to fetch recipe repositories in `make_spack`
