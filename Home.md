@@ -15,11 +15,13 @@ The current recommendation is to use our bootstrap script to install spack, for 
     * [fnal-v1.1.1](https://github.com/FNALssi/fermi-spack-tools/raw/refs/heads/fnal-v1.1.1/bin/bootstrap) — gets the matching fnal-v1.1.1 branch of Spack by default.
     * [fnal-v1.1.0](https://github.com/FNALssi/fermi-spack-tools/raw/refs/heads/fnal-v1.1.0/bin/bootstrap) — gets the matching fnal-v1.1.0 branch of Spack by default   
     * [fnal-v1.0.0](https://github.com/FNALssi/fermi-spack-tools/raw/refs/heads/fnal-v1.0.0/bin/bootstrap) — gets the matching fnal-v1.0.0 branch of Spack by default
+    * [fnal-develop](https://github.com/FNALssi/fermi-spack-tools/raw/refs/heads/fnal-develop/bin/bootstrap) 
+
+* or, deprecated:
     * [v2.23.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_23_0/bin/bootstrap) — previous supported version,  defaults to v0.23.0-fermi
     * [v2.21.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_21_0/bin/bootstrap) — defaults to v0.21.0-fermi
     * [v2.20.0](https://github.com/FNALssi/fermi-spack-tools/raw/v2_20_0/bin/bootstrap) 
-    * [fnal-develop](https://github.com/FNALssi/fermi-spack-tools/raw/refs/heads/fnal-develop/bin/bootstrap) 
-
+    
 * run "bash bootstrap.sh /path/to/directory" 
 * Get a cup of coffee or your favorite beverage
 * source /path/to/directory/setup-env.sh 
